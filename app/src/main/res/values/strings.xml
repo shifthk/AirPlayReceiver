@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirPlay Receiver</string>
+    <string name="notification_channel_name">AirPlay Service</string>
+    <string name="notification_channel_desc">Shows when AirPlay receiver is active</string>
+</resources>
